@@ -1,55 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A group presentation about December festivities in the United Kingdom.">
   <title>December Festivities in the UK</title>
-  <link rel="stylesheet" href="estilos/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="#inicio">UK in December</a>
-    <nav aria-label="Main navigation">
-      <a href="#manuel">Manuel</a>
-      <a href="#alejandro">Alejandro</a>
-      <a href="#raul">Raul</a>
-      <a href="#guillermo">Guillermo</a>
+<body class="m-0 bg-[#101923] font-serif leading-[1.6] text-[#fff8e9]">
+  <header class="sticky top-0 z-10 flex items-center justify-between gap-6 border-b border-[rgba(255,248,233,0.12)] bg-[rgba(16,25,35,0.96)] px-[7vw] py-4 font-sans max-[640px]:items-start max-[640px]:flex-col max-[640px]:gap-2 max-[640px]:px-[6vw] max-[640px]:py-3">
+    <a class="whitespace-nowrap text-sm font-bold uppercase tracking-[0.12em] text-[#f3c969] no-underline" href="#inicio">UK in December</a>
+    <nav class="flex flex-wrap justify-end gap-[0.4rem] max-[640px]:justify-start max-[640px]:gap-[0.1rem]" aria-label="Main navigation">
+      <a class="rounded-full px-3 py-[0.45rem] text-sm text-[#c5d0d5] no-underline transition-colors duration-150 hover:bg-[#192631] hover:text-[#f3c969] focus-visible:bg-[#192631] focus-visible:text-[#f3c969] max-[640px]:px-[0.55rem] max-[640px]:py-[0.4rem] max-[640px]:text-[0.82rem]" href="vistas/Manuel.html">Manuel</a>
+      <a class="rounded-full px-3 py-[0.45rem] text-sm text-[#c5d0d5] no-underline transition-colors duration-150 hover:bg-[#192631] hover:text-[#f3c969] focus-visible:bg-[#192631] focus-visible:text-[#f3c969] max-[640px]:px-[0.55rem] max-[640px]:py-[0.4rem] max-[640px]:text-[0.82rem]" href="vistas/Alejandro.html">Alejandro</a>
+      <a class="rounded-full px-3 py-[0.45rem] text-sm text-[#c5d0d5] no-underline transition-colors duration-150 hover:bg-[#192631] hover:text-[#f3c969] focus-visible:bg-[#192631] focus-visible:text-[#f3c969] max-[640px]:px-[0.55rem] max-[640px]:py-[0.4rem] max-[640px]:text-[0.82rem]" href="vistas/Raul.html">Raul</a>
+      <a class="rounded-full px-3 py-[0.45rem] text-sm text-[#c5d0d5] no-underline transition-colors duration-150 hover:bg-[#192631] hover:text-[#f3c969] focus-visible:bg-[#192631] focus-visible:text-[#f3c969] max-[640px]:px-[0.55rem] max-[640px]:py-[0.4rem] max-[640px]:text-[0.82rem]" href="vistas/Guillermo.html">Guillermo</a>
     </nav>
   </header>
 
-  <main>
-    <section class="hero" id="inicio" aria-labelledby="page-title">
-      <p class="eyebrow">A group presentation</p>
-      <h1 id="page-title">December <span>festivities</span> in the UK</h1>
-      <p class="intro">Discover the traditions, celebrations and special days that make December a magical time across the United Kingdom.</p>
-      <a class="scroll-cue" href="#manuel">Meet the presenters ↓</a>
+  <main class="mx-auto w-[min(1050px,86vw)] max-[640px]:w-[88vw]">
+    <section class="grid min-h-[74vh] content-center py-20 max-[640px]:min-h-[65vh]" id="inicio" aria-labelledby="page-title">
+      <p class="mb-[0.8rem] mt-0 font-sans text-xs font-bold uppercase tracking-[0.18em] text-[#6fa88a]">A group presentation</p>
+      <h1 class="m-0 max-w-[760px] text-[clamp(3rem,8vw,6.5rem)] font-normal leading-[0.98]" id="page-title">December <span class="italic text-[#f3c969]">festivities</span> in the UK</h1>
+      <p class="mb-0 mt-6 max-w-[570px] font-sans text-[1.05rem] text-[#c5d0d5]">Discover the traditions, celebrations and special days that make December a magical time across the United Kingdom.</p>
+      <a class="mt-10 font-sans text-sm text-[#f3c969] no-underline" href="#manuel">Meet the presenters ↓</a>
     </section>
 
-    <section class="topics" aria-label="Our presentation topics">
-      <article class="topic" id="manuel">
-        <span class="topic-number">01 / MANUEL</span>
-        <h2>The Winter Solstice</h2>
-        <p>Discover the shortest day of the year, its traditions and how it is marked in the UK.</p>
+    <section class="grid grid-cols-2 gap-4 pb-20 max-[640px]:grid-cols-1" aria-label="Our presentation topics">
+      <article class="min-h-[205px] scroll-mt-[100px] rounded-xl border border-[rgba(255,248,233,0.09)] bg-[#192631] p-[1.6rem]" id="manuel">
+        <span class="font-sans text-[0.78rem] font-bold tracking-[0.12em] text-[#d76665]">01 / MANUEL</span>
+        <h2 class="my-[0.45rem] text-[1.7rem] font-normal">The Winter Solstice</h2>
+        <p class="m-0 font-sans text-[0.95rem] text-[#c5d0d5]">Discover the shortest day of the year, its traditions and how it is marked in the UK.</p>
       </article>
-      <article class="topic" id="alejandro">
-        <span class="topic-number">02 / ALEJANDRO</span>
-        <h2>Boxing Day</h2>
-        <p>Find out about this public holiday on 26 December and how it is celebrated today.</p>
+      <article class="min-h-[205px] scroll-mt-[100px] rounded-xl border border-[rgba(255,248,233,0.09)] bg-[#192631] p-[1.6rem]" id="alejandro">
+        <span class="font-sans text-[0.78rem] font-bold tracking-[0.12em] text-[#d76665]">02 / ALEJANDRO</span>
+        <h2 class="my-[0.45rem] text-[1.7rem] font-normal">Boxing Day</h2>
+        <p class="m-0 font-sans text-[0.95rem] text-[#c5d0d5]">Find out about this public holiday on 26 December and how it is celebrated today.</p>
       </article>
-      <article class="topic" id="raul">
-        <span class="topic-number">03 / RAUL</span>
-        <h2>Christmas</h2>
-        <p>Learn about the family traditions, festive food and gift-giving of Christmas in the UK.</p>
+      <article class="min-h-[205px] scroll-mt-[100px] rounded-xl border border-[rgba(255,248,233,0.09)] bg-[#192631] p-[1.6rem]" id="raul">
+        <span class="font-sans text-[0.78rem] font-bold tracking-[0.12em] text-[#d76665]">03 / RAUL</span>
+        <h2 class="my-[0.45rem] text-[1.7rem] font-normal">Christmas</h2>
+        <p class="m-0 font-sans text-[0.95rem] text-[#c5d0d5]">Learn about the family traditions, festive food and gift-giving of Christmas in the UK.</p>
       </article>
-      <article class="topic" id="guillermo">
-        <span class="topic-number">04 / GUILLERMO</span>
-        <h2>New Year’s Eve</h2>
-        <p>Discover how people across the UK celebrate on 31 December and welcome the new year.</p>
+      <article class="min-h-[205px] scroll-mt-[100px] rounded-xl border border-[rgba(255,248,233,0.09)] bg-[#192631] p-[1.6rem]" id="guillermo">
+        <span class="font-sans text-[0.78rem] font-bold tracking-[0.12em] text-[#d76665]">04 / GUILLERMO</span>
+        <h2 class="my-[0.45rem] text-[1.7rem] font-normal">New Year’s Eve</h2>
+        <p class="m-0 font-sans text-[0.95rem] text-[#c5d0d5]">Discover how people across the UK celebrate on 31 December and welcome the new year.</p>
       </article>
     </section>
   </main>
 
-  <footer>December Festivities in the UK · Group presentation</footer>
+  <footer class="border-t border-[rgba(255,248,233,0.12)] px-[7vw] py-6 text-center font-sans text-xs text-[#c5d0d5]">December Festivities in the UK · Group presentation</footer>
 </body>
 </html>
