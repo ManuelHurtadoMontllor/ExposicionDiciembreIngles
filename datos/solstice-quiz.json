@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Around which date does the Winter Solstice take place?",
+    "options": ["21 or 22 December", "25 or 26 December", "1 January"],
+    "answer": "21 or 22 December"
+  },
+  {
+    "question": "Which city celebrates Burning the Clocks?",
+    "options": ["London", "Brighton", "Manchester"],
+    "answer": "Brighton"
+  },
+  {
+    "question": "In which county is Stonehenge located?",
+    "options": ["Cornwall", "Wiltshire", "Yorkshire"],
+    "answer": "Wiltshire"
+  },
+  {
+    "question": "What does the Winter Solstice symbolise?",
+    "options": ["The start of summer", "The triumph of light over darkness", "The first day of spring"],
+    "answer": "The triumph of light over darkness"
+  },
+  {
+    "question": "What is Midwinter another name for?",
+    "options": ["The Winter Solstice", "Boxing Day", "New Year's Eve"],
+    "answer": "The Winter Solstice"
+  },
+  {
+    "question": "Which festival takes place in Penzance, Cornwall?",
+    "options": ["Montol Festival", "Burning the Clocks", "Yule Day"],
+    "answer": "Montol Festival"
+  },
+  {
+    "question": "Which plant is traditionally used as an evergreen decoration?",
+    "options": ["Oak", "Holly", "Rose"],
+    "answer": "Holly"
+  },
+  {
+    "question": "What is a Yule Log traditionally associated with?",
+    "options": ["A large welcoming fire", "A summer picnic", "A football match"],
+    "answer": "A large welcoming fire"
+  },
+  {
+    "question": "How many days did Anglo-Saxons and Vikings celebrate Yule?",
+    "options": ["7 days", "12 days", "31 days"],
+    "answer": "12 days"
+  },
+  {
+    "question": "What does the word \"Yuletide\" describe?",
+    "options": ["The summer holiday", "The Christmas period", "The spring festival"],
+    "answer": "The Christmas period"
+  }
+]
