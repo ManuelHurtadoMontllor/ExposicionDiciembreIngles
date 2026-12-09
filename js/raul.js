@@ -6,7 +6,7 @@ const questions = [
     question: "On Christmas morning, what do the kids find at the end of their bed?",
     options: ["A birthday cake", "Their socks", "A school bag"],
     answer: "Their socks",
-    explanation: "Father Christmas fills them with presents at night.",
+    explanation: "Children hang stockings and Father Christmas fills them with presents at night. More presents go under the Christmas tree.",
     photo: "../imagenes/raul/stockings.jpg",
     alt: "Christmas stockings in front of a fireplace",
     credit: "Photo: Andrew Fogg · CC BY 2.0"
@@ -16,7 +16,7 @@ const questions = [
     question: "What do people eat for Christmas lunch?",
     options: ["Fish and chips", "Roast turkey", "Pizza"],
     answer: "Roast turkey",
-    explanation: "With roast potatoes and pigs in blankets.",
+    explanation: "Roast turkey with roast potatoes, vegetables, stuffing, gravy and pigs in blankets.",
     photo: "../imagenes/raul/turkey.jpg",
     alt: "A plate of roast turkey, roast potatoes and pigs in blankets",
     credit: "Photo: Kolforn · CC BY-SA 4.0"
@@ -26,7 +26,7 @@ const questions = [
     question: "At the table, people pull a cracker. What is inside?",
     options: ["A paper crown, a small toy, and a joke", "Money", "Chocolate coins"],
     answer: "A paper crown, a small toy, and a joke",
-    explanation: "Everyone put on your crown!",
+    explanation: "Crackers make a small bang. Everyone puts on their paper crown and reads the joke!",
     photo: "../imagenes/raul/cracker.jpg",
     alt: "People wearing paper crowns pulling a Christmas cracker",
     credit: "Photo: University of Salford Press Office · CC BY 2.0"
@@ -36,7 +36,7 @@ const questions = [
     question: "What is the traditional Christmas dessert?",
     options: ["Christmas pudding", "Ice cream", "Churros"],
     answer: "Christmas pudding",
-    explanation: "A pudding with fruit, often eaten with brandy sauce.",
+    explanation: "A rich, dark pudding with dried fruit, eaten with custard or brandy sauce. Mince pies are popular too.",
     photo: "../imagenes/raul/pudding.jpg",
     alt: "A Christmas pudding on a plate with a jug of sauce",
     credit: "Photo: James Petts · CC BY-SA 2.0"
@@ -46,7 +46,7 @@ const questions = [
     question: "What happens on TV at 3 pm on Christmas Day?",
     options: ["A football match", "The King gives a speech", "A cooking show"],
     answer: "The King gives a speech",
-    explanation: "Many families watch it together after lunch.",
+    explanation: "After lunch, families watch the King’s Christmas message together on TV.",
     photo: "../imagenes/raul/king.jpg",
     alt: "King Charles III",
     fit: "contain",
