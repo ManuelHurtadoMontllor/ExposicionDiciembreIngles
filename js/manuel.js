@@ -81,7 +81,7 @@ function showQuestion() {
   timerId = setInterval(() => {
     secondsLeft -= 1;
     gameTime.textContent = `${secondsLeft} second${secondsLeft === 1 ? "" : "s"}`;
-    gameTimeBar.style.width = `${secondsLeft * 10}%`;
+    gameTimeBar.style.width = `${secondsLeft * 20}%`;
 
     if (secondsLeft <= 5) {
       gameTimeBar.className = "h-full w-full rounded-full bg-[#d76665] transition-all duration-1000";
