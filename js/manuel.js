@@ -15,7 +15,7 @@ let gameQuestions = [];
 let questionIndex = 0;
 let score = 0;
 let streak = 0;
-let secondsLeft = 10;
+let secondsLeft = 20;
 let timerId = null;
 let answering = false;
 
@@ -60,12 +60,12 @@ function showQuestion() {
   }
 
   answering = false;
-  secondsLeft = 10;
+  secondsLeft = 20;
   gameFeedback.textContent = "";
   gameProgress.textContent = `${questionIndex + 1} / ${gameQuestions.length}`;
   gameQuestion.textContent = gameQuestions[questionIndex].question;
   gameOptions.innerHTML = "";
-  gameTime.textContent = "10 seconds";
+  gameTime.textContent = "20 seconds";
   gameTimeBar.style.width = "100%";
   gameTimeBar.className = "h-full w-full rounded-full bg-[#f3c969] transition-all duration-1000";
 
@@ -83,7 +83,7 @@ function showQuestion() {
     gameTime.textContent = `${secondsLeft} second${secondsLeft === 1 ? "" : "s"}`;
     gameTimeBar.style.width = `${secondsLeft * 10}%`;
 
-    if (secondsLeft <= 3) {
+    if (secondsLeft <= 5) {
       gameTimeBar.className = "h-full w-full rounded-full bg-[#d76665] transition-all duration-1000";
     }
 
